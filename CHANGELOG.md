@@ -7,6 +7,13 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.3.2] - 2026-12-03
+
+### Fixed
+
+- Pinned the Temurin JDK Renovate annotation to the `25` series this image is named after, so
+  Renovate only proposes 25 updates instead of the newest upstream release (such as 26).
+
 ## [1.3.1] - 2026-10-22
 
 ### Changed
