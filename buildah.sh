@@ -4,7 +4,7 @@ set -euo pipefail
 
 JAVA_MAJOR="25"
 # renovate: datasource=github-releases depName=adoptium/temurin25-binaries extractVersion=^jdk-(?<version>25(?:\.\d+)*\+\d+)$
-JAVA_VERSION="25.0.3+9"
+JAVA_VERSION="25.0.5+8"
 JAVA_HOME="/usr/local/java/current"
 for variable in JAVA_MAJOR JAVA_VERSION JAVA_HOME; do
   buildah config --env "${variable}=${!variable}" "${BASE_CONTAINER}"
