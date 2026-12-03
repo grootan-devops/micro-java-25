@@ -7,6 +7,13 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-03
+
+### Changed
+
+- Updated [`adoptium/temurin25-binaries`](https://github.com/adoptium/temurin25-binaries) from [`25.0.3+9` to `25.0.5+8`](https://github.com/adoptium/temurin25-binaries/releases/tag/25.0.5+8)
+- Updated [`grootan-devops/micro-root`](https://github.com/grootan-devops/micro-root) from [`1.0.0` to `1.2.2`](https://github.com/grootan-devops/micro-root/releases/tag/1.2.2)
+
 ## [1.3.1] - 2026-10-22
 
 ### Changed
